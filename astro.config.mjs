@@ -4,7 +4,7 @@ import relativeLinks from 'astro-rehype-relative-markdown-links';
 
 export default defineConfig({
 	markdown: {
-		rehypePlugins: [relativeLinks],
+		rehypePlugins: [[relativeLinks, { collectionBase: false, trailingSlash: 'always' }]],
 	},
 	integrations: [
 		starlight({
